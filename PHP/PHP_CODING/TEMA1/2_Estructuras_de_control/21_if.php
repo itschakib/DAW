@@ -1,34 +1,45 @@
-```php
+
 <?php
 
-// FORMAS DE HACER UNA ESTRUCTURA DE CONTROL IF
+// ESTRUCTURAS DE CONTROL CONDICIONALES
+// Permiten ejecutar código dependiendo de una condición.
+// La condición se evalúa como true o false.
 
 $a = 1;
 
 
-// Primera forma
+// ==================== IF ====================
+
+// IF: ejecuta el código si la condición es verdadera.
+
+// Primera forma: con llaves (la más habitual).
 
 if ($a > 0) {
     echo "<p>El número es positivo</p>";
 }
 
 
-// Segunda forma
+// Segunda forma: sin llaves.
+// Solo permite controlar una instrucción.
 
 if ($a > 0)
     echo "<p>El número es positivo</p>";
 
 
-// Tercera forma
+// Tercera forma: sintaxis alternativa.
+// Se utiliza especialmente al combinar PHP con HTML.
 
 if ($a > 0):
     echo "<p>El número es positivo</p>";
 endif;
 
 
-// FORMAS DE HACER UNA ESTRUCTURA DE CONTROL IF ELSE
+// ==================== IF ELSE ====================
 
-// Primera forma
+// IF: se ejecuta si la condición es true.
+// ELSE: se ejecuta si la condición es false.
+
+// Primera forma: con llaves.
 
 if ($a > 0) {
     echo "<p>El número es positivo</p>";
@@ -37,7 +48,7 @@ if ($a > 0) {
 }
 
 
-// Segunda forma
+// Segunda forma: sin llaves.
 
 if ($a > 0)
     echo "<p>El número es positivo</p>";
@@ -45,7 +56,7 @@ else
     echo "<p>El número es cero o negativo</p>";
 
 
-// Tercera forma
+// Tercera forma: sintaxis alternativa.
 
 if ($a > 0):
     echo "<p>El número es positivo</p>";
@@ -54,9 +65,14 @@ else:
 endif;
 
 
-// FORMAS DE HACER UN IF ELSEIF
+// ==================== IF ELSEIF ELSE ====================
 
-// Primera forma
+// IF: comprueba la primera condición.
+// ELSEIF: comprueba otra condición si las anteriores son falsas.
+// ELSE: se ejecuta si ninguna condición es verdadera.
+// Solo se ejecuta el primer bloque cuya condición sea verdadera.
+
+// Primera forma: con llaves.
 
 if ($a > 0) {
     echo "<p>El número es positivo</p>";
@@ -67,7 +83,7 @@ if ($a > 0) {
 }
 
 
-// Segunda forma
+// Segunda forma: sin llaves.
 
 if ($a > 0)
     echo "<p>El número es positivo</p>";
@@ -77,7 +93,7 @@ else
     echo "<p>El número es negativo</p>";
 
 
-// Tercera forma
+// Tercera forma: sintaxis alternativa.
 
 if ($a > 0):
     echo "<p>El número es positivo</p>";
@@ -88,4 +104,3 @@ else:
 endif;
 
 ?>
-```
