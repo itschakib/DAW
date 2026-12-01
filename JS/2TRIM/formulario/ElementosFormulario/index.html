@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementos de formulario</title>
+    <script src="code.js" defer></script>
+</head>
+
+<body>
+
+    <!--
+        ESTRUCTURA DE UN FORMULARIO
+
+        id: identificador único del formulario.
+        name: nombre del formulario.
+        method: método de envío (GET o POST).
+        action: URL donde se envían los datos.
+    -->
+
+    <form id="formu" name="formulario" method="POST">
+
+        <!--
+            ATRIBUTOS DE UN INPUT
+
+            type: tipo de elemento.
+            name: nombre del elemento.
+            value: valor predeterminado del elemento.
+            id: identificador único.
+            class: clase utilizada en CSS.
+            placeholder: texto de ayuda cuando está vacío.
+        -->
+
+        <!-- TEXT: permite introducir texto normal -->
+        Nombre:
+        <input type="text" name="nombre" id="nombre"
+            class="campo" value="default" placeholder="Tu nombre">
+        <br>
+
+        <!-- HIDDEN: campo oculto que puede enviar datos al servidor -->
+        <input type="hidden" name="usuario" value="123">
+
+        <!-- NUMBER: permite introducir valores numéricos -->
+        Edad:
+        <input type="number" name="edad">
+        <br>
+
+        <!-- PASSWORD: oculta visualmente los caracteres introducidos -->
+        Contraseña:
+        <input type="password" name="clave">
+        <br>
+
+        <!-- EMAIL: campo con validación básica de correo electrónico -->
+        Correo:
+        <input type="email" name="correo">
+        <br>
+
+        <!-- DATE: permite seleccionar una fecha -->
+        Fecha:
+        <input type="date" name="fecha">
+        <br>
+
+        <!-- COLOR: permite seleccionar un color -->
+        Color:
+        <input type="color" name="color">
+        <br>
+
+        <!-- CHECKBOX: permite marcar o desmarcar opciones -->
+        <input type="checkbox" name="condiciones">
+        Aceptar condiciones
+        <br>
+
+        <!--
+            RADIO: permite seleccionar una única opción de un grupo.
+            Los elementos del mismo grupo deben tener el mismo name.
+        -->
+        <input type="radio" name="sexo" value="hombre"> Hombre
+        <input type="radio" name="sexo" value="mujer"> Mujer
+        <br>
+
+        <!-- TEXTAREA: permite introducir texto de varias líneas -->
+        Comentario:
+        <textarea name="comentario"></textarea>
+        <br>
+
+        <!-- BUTTON: botón sin acción predeterminada -->
+        <input type="button" value="Mostrar" onclick="mostrar()">
+
+        <!-- Botones para practicar los métodos -->
+        <input type="button" value="Focus" onclick="darFoco()">
+        <input type="button" value="Blur" onclick="quitarFoco()">
+        <input type="button" value="Select" onclick="seleccionar()">
+
+        <!-- SUBMIT: envía el formulario -->
+        <input type="submit" value="Enviar">
+
+        <!-- RESET: restaura los valores iniciales -->
+        <input type="reset" value="Borrar">
+
+    </form>
+
+</body>
+
+</html>
