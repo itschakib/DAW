@@ -109,3 +109,28 @@
 </body>
 
 </html>
+// WHILE:
+// Comprueba la condición antes de ejecutar.
+// Puede ejecutarse cero o más veces.
+
+// DO-WHILE:
+// Comprueba la condición después de ejecutar.
+// Se ejecuta como mínimo una vez.
+// Termina con while(condicion);
+
+// FOR:
+// for(inicializacion; condicion; actualizacion)
+// Se utiliza normalmente cuando conocemos las iteraciones.
+
+// BUCLES ANIDADOS:
+// Un bucle dentro de otro.
+// El bucle interior se ejecuta completamente
+// por cada iteración del bucle exterior.
+
+// FOREACH:
+// Se utiliza para recorrer los elementos de un array.
+
+// BUCLE INFINITO:
+// Ocurre cuando la condición nunca se vuelve falsa.
+
+// Podemos generar código HTML dinámicamente con bucles.

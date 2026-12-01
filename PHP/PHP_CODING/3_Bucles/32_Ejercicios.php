@@ -24,14 +24,15 @@
         }
         $suma = 0;
         $sumaNormal = 0;
-        for ($i = 0; $i < $num; $i++) {
-            if ($i % 2 == 0) {
-                $suma = $suma - $i;
-            } else {
-                $suma = $suma + $i;
-            }
-            $sumaNormal = $sumaNormal + $i;
-        }
+      for ($i = 1; $i <= $num; $i++) {
+    if ($i % 2 == 0) {
+        $suma = $suma - $i;
+    } else {
+        $suma = $suma + $i;
+    }
+
+    $sumaNormal = $sumaNormal + $i;
+}
         if ($suma == $sumaNormal) {
             $comparacion = "Las dos sumas son iguales";
         } else {
@@ -51,17 +52,22 @@
     <!--Ejercicio 8-->
     <p>Crea la funcion factorial($n) para enteros de 0 a 15 . rechanzando valores fuera de ese parametros.</p>
     <?php
-    function factorial($n)
-    {
-        if ($n < 0 || $n > 15) {
-            return "el numero debe estar entre 0 y 15 ";
-        }
-        $resultado = 1;
-        for ($i = 1; $i < $n; $i++) {
-            $resultado = $resultado * $i;
-        }
-        return $resultado;
+ function factorial($n)
+{
+    if (!is_int($n) || $n < 0 || $n > 15) {
+        return "El número debe ser un entero entre 0 y 15";
     }
+
+    $resultado = 1;
+
+    for ($i = 1; $i <= $n; $i++) {
+        $resultado = $resultado * $i;
+    }
+
+    return $resultado;
+}
+
+echo factorial(5); // 120
     echo factorial(5);
     echo $Salto;
     echo $Salto;

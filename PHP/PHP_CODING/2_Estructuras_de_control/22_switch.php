@@ -1,4 +1,4 @@
-```php
+
 <?php
 
 // ESTRUCTURA DE UN SWITCH
@@ -13,8 +13,8 @@
 //     default:
 //         ......
 // }
-
-
+// Without break, PHP continues executing the following cases without checking their conditions again.
+ 
 // SWITCH CON NÚMEROS
 
 function operando($operacion)
@@ -56,29 +56,28 @@ operando(rand(1, 5));
 // Si entra "finde":
 // "VAMOOOO"
 
-$dia = "lunes";
+$dia1 = "finde";
 
-switch ($dia) {
+switch ($dia1) {
 
     case "finde":
         echo "<p>VAMOOOO</p>";
         break;
 
     default:
-        echo "<p>Me encantan los $dia</p>";
+        echo "<p>Me encantan los $dia1</p>";
 }
-
+$dia2 = "martes";
 
 // VARIOS CASES PARA LA MISMA ACCIÓN
 
-switch ($dia) {
+switch ($dia2) {
 
-    case "lunes":
-    case "martes":
+    case "lunes": case "martes":
     case "miercoles":
     case "jueves":
     case "viernes":
-        echo "<p>Me encantan los $dia</p>";
+        echo "<p>Me encantan los $dia2</p>";
         break;
 
     default:
@@ -90,7 +89,7 @@ switch ($dia) {
 
 // PRIMER CASE:
 // El primer número es mayor o igual al segundo
-// O el segundo número es menor o igual a 2.
+// y el segundo número es menor o igual a 2.
 //
 // SEGUNDO CASE:
 // El primer número es menor que el segundo
@@ -119,6 +118,15 @@ condiciones(4, 5);
 // COMPROBAR SI UN NÚMERO ES PAR O IMPAR
 
 $num = rand(1, 100);
+switch ($num) {
+
+    case ($num % 2 == 0):
+        echo "<h3>El número $num es par</h3>";
+        break;
+
+    default:
+        echo "<h3>El número $num es impar</h3>";
+}
 
 switch (true) {
 
@@ -148,14 +156,25 @@ switch ($num) {
 }
 
 ?>
-```
+<!-- 
+// SWITCH: compara valores utilizando ==, no ===.
+// CASE: indica un posible valor o condición.
+// BREAK: termina la ejecución del switch.
+// DEFAULT: se ejecuta si ningún case coincide.
 
-### Lo importante de este archivo
+// Sin break, se ejecutan los siguientes cases sin comprobar sus condiciones.
 
-* `switch` comprueba diferentes casos de una variable.
-* `case` → cada posible caso.
-* `break` → termina ese caso.
-* `default` → se ejecuta si no coincide ningún `case`.
-* Se pueden poner **varios `case` seguidos** para ejecutar la misma acción.
-* `switch (true)` permite utilizar **condiciones** dentro de los `case`.
-* `%` sirve para obtener el **resto** de una división y comprobar si un número es par o impar.
+// switch($variable): compara valores.
+// switch(true): permite evaluar condiciones booleanas.
+
+// PHP convierte 0 en false y cualquier número distinto de 0
+// en true cuando lo compara con un booleano mediante ==.
+
+// rand(1, 100): genera un número aleatorio entre 1 y 100.
+
+// $num % 2 == 0: número par.
+// $num % 2 != 0: número impar.
+
+// Para comprobar condiciones, es mejor utilizar switch(true)
+// y evitar comparaciones innecesarias entre números y booleanos.
+ -->

@@ -9,9 +9,11 @@
 
 <body>
     <h1>hola</h1>
+    
     <!-- Parte estática de mi web -->
     <p>Esto es una intro de PHP</p>
     <p>Este texto es HTML puro, no tiene na de CSS ni JS ni PHP..</p>
+
     <!-- To start a php element inside the html file we open like this -->
     <p>
         <?php
@@ -21,9 +23,18 @@
         echo "hola";
         ?>
     </p>
+
     <!-- Or u can do both by putting the html element inside of php using "" -->
     <?php
     echo "<p>hola<p>";
+    ?>
+    <!--
+     // echo "Hola";         -> Muestra texto directamente.
+    // echo "<p>Hola</p>";  -> Muestra texto dentro de un párrafo HTML.
+    // echo "Hola<br>";     -> Muestra texto con un salto de línea.
+     -->
+
+<?php
     /* the date function */
     echo date("d/m/y H:i:s");
     echo $salto . $salto;
